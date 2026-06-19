@@ -1,0 +1,14 @@
+# Editor settings (personal, not project-specific)
+.vscode/
+.idea/
+
+# Vim swap files
+*.sw?
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Log files
+*.log
