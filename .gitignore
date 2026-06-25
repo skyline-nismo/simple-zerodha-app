@@ -1,14 +1,39 @@
-# Editor settings (personal, not project-specific)
+# ============================================================
+# simple-zerodha-app/.gitignore
+# Static Website — HTML5 / CSS3
+# No build tools, no package manager, no dependencies
+# ============================================================
+
+# ----- IDE & Editor -----------------------------------------
+# VS Code: personal settings are machine-specific, not project-shared
+# (includes launch.json which contains absolute local machine paths)
 .vscode/
+# JetBrains IDEs
 .idea/
 
-# Vim swap files
-*.sw?
-
-# OS-generated files
+# ----- OS Generated Files -----------------------------------
+# macOS
 .DS_Store
+.DS_Store?
+.AppleDouble
+.LSOverride
+# Windows
 Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
 desktop.ini
+$RECYCLE.BIN/
+# Linux
+*~
 
-# Log files
+# ----- Vim Swap Files ---------------------------------------
+*.sw?
+*.swp
+
+# ----- Logs -------------------------------------------------
 *.log
+
+# ----- Temp / Scratch ---------------------------------------
+*.tmp
+*.temp
+~$*
